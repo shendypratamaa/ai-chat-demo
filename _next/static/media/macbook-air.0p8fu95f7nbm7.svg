@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf1f7"/><stop offset="1" stop-color="#cddbe7"/></linearGradient>
+<linearGradient id="side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fa5b8"/><stop offset=".25" stop-color="#b4c6d6"/><stop offset=".7" stop-color="#b4c6d6"/><stop offset="1" stop-color="#8fa5b8"/></linearGradient>
+<linearGradient id="down" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3dfe9"/><stop offset=".5" stop-color="#b4c6d6"/><stop offset="1" stop-color="#8fa5b8"/></linearGradient>
+<radialGradient id="shadow"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a5c"/><stop offset=".5" stop-color="#c2307f"/><stop offset="1" stop-color="#4a34c9"/></linearGradient>
+</defs>
+<path fill="url(#wall)" d="M0 0h800v600H0z"/>
+<ellipse cx="400" cy="520" rx="320" ry="26" fill="url(#shadow)"/>
+<rect x="172" y="130" width="456" height="300" rx="20" fill="#101216"/><rect x="184" y="142" width="432" height="276" rx="10" fill="url(#screen)"/><path d="M184 350q120-110 220-40t212-70v168q0 10-10 10H194q-10 0-10-10z" fill="#fff" fill-opacity=".16"/><rect x="372" y="142" width="56" height="13" rx="5" fill="#101216"/>
+<path d="M172 430h456l62 66H110z" fill="url(#down)"/><path d="M194 438h412l28 30H166z" fill="#101216" fill-opacity=".75"/><path d="M340 474h120l6 14H334z" fill="#000" fill-opacity=".12"/><path d="M110 496h580q0 18-22 18H132q-22 0-22-18z" fill="url(#side)"/>
+</svg>
